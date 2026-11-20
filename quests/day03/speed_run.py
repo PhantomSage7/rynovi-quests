@@ -12,7 +12,8 @@ from quests.day03 import fake_web
 
 async def fetch_one(url: str) -> tuple[str, int]:
     """TODO 3.1 · Fetch one page with `await fake_web.fetch(url)` and return (url, length of the page)."""
-    raise NotImplementedError
+    page = await fake_web.fetch(url)
+    return (url, len(page))
 
 
 async def fetch_all(urls: list[str]) -> list[tuple[str, int]]:
